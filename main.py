@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Kitchen Perfumery: an inspired-by Santal 33 formula (not affiliated)."""
+"""Kitchen Perfumery: an inspired-by Santal 33 formula (not affiliated).
+
+The concentrate parts below are asserted to sum to exactly 10.00 g and
+the entry text to fit the 1-1000 character gate before it is written
+to /output/entry.txt.
+"""
 import os
 
 # Concentrate, grams. Checked below: the parts sum to exactly 10.00 g.
